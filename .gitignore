@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Data and Outputs (Essential for keeping Git repo size reasonable)
+output/
+analysis_batch/
+analysis_scheme1/
+analysis_scheme2/
+*.parquet
+*.pickle
+*.csv
+*.log
+*.html
+
+# Project specific ignores
+pipline/logs/
+dealdeal/*.log
+back_test/*.log
